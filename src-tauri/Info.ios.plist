@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- Merged into the generated Info.plist (src-tauri/gen/apple). The app's
+       own page is already allowed these without a second prompt
+       (on_permission_request in src/lib.rs); iOS still shows its own
+       permission dialog the first time, with this text. -->
+  <key>NSCameraUsageDescription</key>
+  <string>Used by the QR code scanner and by voice and video calls.</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Used by voice and video calls.</string>
+  <!-- Local share finds other devices on the same Wi-Fi by multicast. -->
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>Local share finds and talks to your other devices on the same Wi-Fi.</string>
+</dict>
+</plist>

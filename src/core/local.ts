@@ -1,7 +1,7 @@
 /**
  * Local share, page side: talks to the native app's local service
  * (src-tauri/src/local/) with `invoke('local_…')` and its `local://…`
- * events. Only works inside the Windows, Linux or Android app; see
+ * events. Only works inside the Windows, Linux, Android or iOS app; see
  * docs/local-share.md for how devices find, pair with and reach each other.
  */
 import { invoke, type InvokeArgs } from '@tauri-apps/api/core';

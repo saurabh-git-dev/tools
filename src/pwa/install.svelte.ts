@@ -6,7 +6,7 @@
  */
 import { sectionHref } from '../ui/section';
 
-/** Running inside the Windows, Linux or Android app (src-tauri/) rather than a browser. */
+/** Running inside the Windows, Linux, Android or iOS app (src-tauri/) rather than a browser. */
 export function isNativeApp(): boolean {
   return typeof window !== 'undefined' && '__TAURI_INTERNALS__' in window;
 }

@@ -134,7 +134,8 @@ them and work offline after that. The icons come from `tools/make-icons.py`.
 
 Windows (x64), Linux (x64 and arm64: AppImage, deb, rpm) and Android apps
 wrap the same site with [Tauri](https://tauri.app) and are attached to every
-[release](../../releases). See [docs/native-apps.md](docs/native-apps.md).
+[release](../../releases); iOS wraps it too, built locally for now (see
+[docs/native-apps.md](docs/native-apps.md)).
 The footer shows the version running, links to the source, and offers a
 download when a newer release is out (it asks GitHub for the latest version
 at most twice a day).
@@ -175,7 +176,7 @@ jsDelivr when first used, then cached.
 - [IT tools](docs/it-tools.md): the `it/` section, how sharing fits in, adding a tool
 - [Video](docs/video.md): the `video/` section, WebCodecs and ffmpeg.wasm, defaults
 - [Screen recorder](docs/screen-recorder.md): recording, storage in the browser, the library
-- [Native apps](docs/native-apps.md): the Tauri shell, release pipeline, versioning and Android signing
+- [Native apps](docs/native-apps.md): the Tauri shell, release pipeline, versioning, and Android and iOS signing
 - [Local share](docs/local-share.md): finding, pairing with and sending to devices on the local network
 
 ## License

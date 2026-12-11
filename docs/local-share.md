@@ -1,6 +1,6 @@
 # Local share
 
-Local share is a tab of Connect in the Windows, Linux and Android apps (`#/local`,
+Local share is a tab of Connect in the Windows, Linux, Android and iOS apps (`#/local`,
 `src/ui/connect/LocalPage.svelte`). It finds devices on the same network
 and talks to them directly, with no internet and no server. It sits next to
 the usual Connect tab (`#/connect`, a QR code and WebRTC through a
